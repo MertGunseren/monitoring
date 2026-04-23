@@ -54,7 +54,7 @@
                 "value": 0
               },
               {
-                "color": "red",
+                "color": "dark-red",
                 "value": 0
               },
               {
@@ -74,7 +74,7 @@
       },
       "id": 2,
       "options": {
-        "colorMode": "value",
+        "colorMode": "background_solid",
         "graphMode": "area",
         "justifyMode": "auto",
         "orientation": "auto",
@@ -94,7 +94,7 @@
       "targets": [
         {
           "editorMode": "code",
-          "expr": "up{job=\"example-app\"}",
+          "expr": "max(up{job=\"example-app\"} or vector(0))",
           "legendFormat": "__auto",
           "range": true,
           "refId": "A"
@@ -220,6 +220,6 @@
   "timezone": "Europe/Istanbul",
   "title": "example-app ",
   "uid": "melwrqn",
-  "version": 3,
+  "version": 6,
   "weekStart": ""
 }
